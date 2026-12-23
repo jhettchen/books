@@ -291,7 +291,7 @@ const BOOKS = [
     title: "Hannibal",
     author: "Thomas Harris",
     year: 1999,
-    cover: "",
+    cover: "covers/Hannibal.webp",
     status: "planned",
     blurb: ""
   },
