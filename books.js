@@ -12,7 +12,7 @@ const BOOKS = [
     title: "The Culture of Narcissism",
     author: "Christopher Lasch",
     year: 1979,
-    cover: "covers/Culture-of-Narcissism.jpg",
+    cover: "covers/Culture-of-Narcissism.webp",
     status: "active",
     blurb: "Start here to understand every problem with mass culture. Foundational post-left reading."
   },
@@ -21,7 +21,7 @@ const BOOKS = [
     title: "The Interpretation of Dreams",
     author: "Sigmund Freud",
     year: 1899,
-    cover: "covers/Interpretation-Of-Dreams.jpg",
+    cover: "covers/Interpretation-Of-Dreams.webp",
     status: "active",
     blurb: "“Dreams are never concerned with trivialities; we do not allow our sleep to be disturbed by trifles.”"
   },
@@ -30,7 +30,7 @@ const BOOKS = [
     title: "Females",
     author: "Andrea Long Chu",
     year: 2019,
-    cover: "covers/Females.jpg",
+    cover: "covers/Females.webp",
     status: "archive",
     blurb: "“Everyone is female, and everyone hates it.”"
   },
@@ -39,7 +39,7 @@ const BOOKS = [
     title: "American Psycho",
     author: "Bret Easton Ellis",
     year: 1991,
-    cover: "covers/American-Psycho.jpg",
+    cover: "covers/American-Psycho.webp",
     status: "archive",
     blurb: ""
   },
@@ -48,7 +48,7 @@ const BOOKS = [
     title: "Ethics and Infinity",
     author: "Emmanuel Levinas",
     year: 1982,
-    cover: "covers/Ethics-and-Infinity.jpg",
+    cover: "covers/Ethics-and-Infinity.webp",
     status: "archive",
     blurb: ""
   },
@@ -57,7 +57,7 @@ const BOOKS = [
     title: "The Myth of Sisyphus",
     author: "Albert Camus",
     year: 1942,
-    cover: "covers/Myth-of-Sisyphus.png",
+    cover: "covers/Myth-of-Sisyphus.webp",
     status: "archive",
     blurb: ""
   },
@@ -66,7 +66,7 @@ const BOOKS = [
     title: "Famesick",
     author: "Lena Dunham",
     year: 2026,
-    cover: "covers/Famesick.png",
+    cover: "covers/Famesick.webp",
     status: "archive",
     blurb: ""
   },
@@ -75,7 +75,7 @@ const BOOKS = [
     title: "Being and Time",
     author: "Martin Heidegger",
     year: 1927,
-    cover: "covers/Being-and-Time.jpg",
+    cover: "covers/Being-and-Time.webp",
     status: "archive",
     blurb: ""
   },
@@ -84,7 +84,7 @@ const BOOKS = [
     title: "Civilization and Its Discontents",
     author: "Sigmund Freud",
     year: 1930,
-    cover: "covers/Civilization-and-Its-Discontents.png",
+    cover: "covers/Civilization-and-Its-Discontents.webp",
     status: "archive",
     blurb: "“A small minority are enabled by their constitution to find happiness, in spite of everything, along the path of love. But far-reaching mental changes in the function of love are necessary before this can happen. These people make themselves independent of their object's acquiescence by displacing what they mainly value from being loved on to loving; they protect themselves against the loss of the object by directing their love, not to single objects but to all men alike; and they avoid uncertainties and disappointments of genital love by turning away from its sexual aims and transforming the instinct into an impulse with an inhibited aim.”"
   },
@@ -93,7 +93,7 @@ const BOOKS = [
     title: "Three Essays on the Theory of Sexuality",
     author: "Sigmund Freud",
     year: 1905,
-    cover: "covers/Three-Essays-on-the-Theory-of-Sexuality.png",
+    cover: "covers/Three-Essays-on-the-Theory-of-Sexuality.webp",
     status: "archive",
     blurb: ""
   },
@@ -102,7 +102,7 @@ const BOOKS = [
     title: "Platform",
     author: "Michel Houellebecq",
     year: 2001,
-    cover: "covers/Platform.png",
+    cover: "covers/Platform.webp",
     status: "archive",
     blurb: ""
   },
@@ -111,7 +111,7 @@ const BOOKS = [
     title: "The Elementary Particles",
     author: "Michel Houellebecq",
     year: 1998,
-    cover: "covers/Elementary-Particles.png",
+    cover: "covers/Elementary-Particles.webp",
     status: "archive",
     blurb: "“Humor won’t save you; it doesn’t really do anything at all. You can look at life ironically for years, maybe decades; there are people who seem to go through most of their lives seeing the funny side, but in the end, life always breaks your heart. Doesn’t matter how brave you are, how reserved, or how much you’ve developed a sense of humor, you still end up with your heart broken. That’s when you stop laughing. In the end there’s just the cold, the silence and the loneliness. In the end, there’s only death.”"
   },
@@ -120,7 +120,7 @@ const BOOKS = [
     title: "Submission",
     author: "Michel Houellebecq",
     year: 2015,
-    cover: "covers/Submission.png",
+    cover: "covers/Submission.webp",
     status: "archive",
     blurb: ""
   },
@@ -129,7 +129,7 @@ const BOOKS = [
     title: "The Bell Jar",
     author: "Sylvia Plath",
     year: 1963,
-    cover: "covers/Bell-Jar.jpg",
+    cover: "covers/Bell-Jar.webp",
     status: "archive",
     blurb: ""
   },
@@ -138,7 +138,7 @@ const BOOKS = [
     title: "The Symposium",
     author: "Plato",
     year: "c. 385 BC",
-    cover: "covers/Symposium.png",
+    cover: "covers/Symposium.webp",
     status: "archive",
     blurb: ""
   },
@@ -147,7 +147,7 @@ const BOOKS = [
     title: "100 Boyfriends",
     author: "Brontez Purnell",
     year: 2021,
-    cover: "covers/100-Boyfriends.png",
+    cover: "covers/100-Boyfriends.webp",
     status: "archive",
     blurb: ""
   },
@@ -156,7 +156,7 @@ const BOOKS = [
     title: "The Catcher in the Rye",
     author: "J.D. Salinger",
     year: 1951,
-    cover: "covers/Catcher-in-the-Rye.png",
+    cover: "covers/Catcher-in-the-Rye.webp",
     status: "archive",
     blurb: ""
   },
@@ -165,7 +165,7 @@ const BOOKS = [
     title: "Slaughterhouse-Five",
     author: "Kurt Vonnegut",
     year: 1969,
-    cover: "covers/Slaughterhouse-Five.png",
+    cover: "covers/Slaughterhouse-Five.webp",
     status: "archive",
     blurb: ""
   },
@@ -174,7 +174,7 @@ const BOOKS = [
     title: "The Painted Word",
     author: "Tom Wolfe",
     year: 1975,
-    cover: "covers/The-Painted-Word.png",
+    cover: "covers/The-Painted-Word.webp",
     status: "archive",
     blurb: ""
   },
@@ -183,7 +183,7 @@ const BOOKS = [
     title: "Welcome to the Desert of the Real",
     author: "Slavoj Žižek",
     year: 2002,
-    cover: "covers/Welcome-to-the-Desert-of-the-Real.png",
+    cover: "covers/Welcome-to-the-Desert-of-the-Real.webp",
     status: "archive",
     blurb: ""
   },
@@ -192,7 +192,7 @@ const BOOKS = [
     title: "Heaven in Disorder",
     author: "Slavoj Žižek",
     year: 2021,
-    cover: "covers/Heaven-in-Disorder.png",
+    cover: "covers/Heaven-in-Disorder.webp",
     status: "archive",
     blurb: ""
   },
@@ -201,7 +201,7 @@ const BOOKS = [
     title: "Bronze Age Mindset",
     author: "Bronze Age Pervert",
     year: 2018,
-    cover: "covers/Bronze-Age-Mindset.png",
+    cover: "covers/Bronze-Age-Mindset.webp",
     status: "archive",
     blurb: "“Many times I've wished, not so much that I was someone else, nor that I was immortal, but that I could live many different lives simultaneously and not be limited to being only one thing.”"
   },
@@ -210,7 +210,7 @@ const BOOKS = [
     title: "The Revolt of the Elites and the Betrayal of Democracy",
     author: "Christopher Lasch",
     year: 1995,
-    cover: "covers/Revolt-of-the-Elites.jpg",
+    cover: "covers/Revolt-of-the-Elites.webp",
     status: "planned",
     blurb: ""
   },
@@ -219,7 +219,7 @@ const BOOKS = [
     title: "Tell Them I Said No",
     author: "Martin Herbert",
     year: 2016,
-    cover: "covers/Tell-Them-I-Said-No.png",
+    cover: "covers/Tell-Them-I-Said-No.webp",
     status: "planned",
     blurb: ""
   },
@@ -228,7 +228,7 @@ const BOOKS = [
     title: "Between Men: English Literature and Male Homosocial Desire",
     author: "Eve Kosofsky Sedgwick",
     year: 1985,
-    cover: "covers/Between-Men.jpg",
+    cover: "covers/Between-Men.webp",
     status: "planned",
     blurb: ""
   },
@@ -237,7 +237,7 @@ const BOOKS = [
     title: "Play It as It Lays",
     author: "Joan Didion",
     year: 1970,
-    cover: "covers/Play-It-As-It-Lays.jpg",
+    cover: "covers/Play-It-As-It-Lays.webp",
     status: "planned",
     blurb: ""
   },
@@ -246,7 +246,7 @@ const BOOKS = [
     title: "Sexual Personae: Art and Decadence from Nefertiti to Emily Dickinson",
     author: "Camille Paglia",
     year: 1990,
-    cover: "covers/Sexual-Personae.jpg",
+    cover: "covers/Sexual-Personae.webp",
     status: "planned",
     blurb: ""
   },
@@ -255,7 +255,7 @@ const BOOKS = [
     title: "Serotonin",
     author: "Michel Houellebecq",
     year: 2019,
-    cover: "covers/Serotonin.jpg",
+    cover: "covers/Serotonin.webp",
     status: "planned",
     blurb: ""
   },
@@ -264,7 +264,7 @@ const BOOKS = [
     title: "Dirtbag: Essays",
     author: "Amber A'Lee Frost",
     year: 2023,
-    cover: "covers/Dirtbag.jpg",
+    cover: "covers/Dirtbag.webp",
     status: "planned",
     blurb: ""
   },
@@ -273,7 +273,7 @@ const BOOKS = [
     title: "Against Interpretation and Other Essays",
     author: "Susan Sontag",
     year: 1966,
-    cover: "covers/Against-Interpretation.jpg",
+    cover: "covers/Against-Interpretation.webp",
     status: "planned",
     blurb: ""
   },
@@ -282,7 +282,7 @@ const BOOKS = [
     title: "The Bonfire of the Vanities",
     author: "Tom Wolfe",
     year: 1987,
-    cover: "covers/Bonfire-of-the-Vanities.jpg",
+    cover: "covers/Bonfire-of-the-Vanities.webp",
     status: "planned",
     blurb: ""
   },
@@ -300,7 +300,7 @@ const BOOKS = [
     title: "The Sailor Who Fell from Grace with the Sea",
     author: "Yukio Mishima",
     year: 1963,
-    cover: "covers/Sailor-Who-Fell-From-Grace-With-The-Sea.png",
+    cover: "covers/Sailor-Who-Fell-From-Grace-With-The-Sea.webp",
     status: "planned",
     blurb: ""
   }

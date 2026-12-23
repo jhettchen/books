@@ -9,6 +9,7 @@ function renderGrid(containerId, books) {
     let cover;
     if (book.cover) {
       cover = document.createElement("img");
+      cover.loading = "lazy";
       cover.src = book.cover;
       cover.alt = book.title;
     } else {
