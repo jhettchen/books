@@ -1,23 +1,24 @@
-// Shows a cover in 1-bit: pure black and white dots, using the Atkinson
-// dithering of the early Macintosh. The color image stays underneath and
-// appears on hover (see .cover in style.css). The image must sit in a .cover box.
+// Shows a cover in 1-bit dots, using the Atkinson dithering of the early
+// Macintosh: black and white at first, and in color on hover, where red, green
+// and blue are each fully on or off (see .cover in style.css). The image must
+// sit in a .cover box.
 
 function dither(img) {
   const frame = img.parentElement;
-  let canvas = null;
+  let canvases = [];
 
   function draw() {
     const box = img.getBoundingClientRect();
     const width = Math.ceil(box.width);
     const height = Math.ceil(box.height);
     if (!width || !height || !img.naturalWidth) return;
-    if (canvas && canvas.width === width && canvas.height === height) return;
+    if (canvases[0]?.width === width && canvases[0].height === height) return;
 
     try {
-      const next = ditheredCanvas(img, width, height);
-      if (canvas) canvas.remove();
-      canvas = next;
-      frame.appendChild(canvas);
+      const next = ditheredCanvases(img, width, height);
+      canvases.forEach(canvas => canvas.remove());
+      canvases = next;
+      frame.append(...canvases);
     } catch {
       // Pixels can't be read when the page is opened as a file: keep the color cover.
     }
@@ -33,13 +34,10 @@ function dither(img) {
   img.addEventListener("error", () => frame.classList.add("ready"), { once: true });
 }
 
-function ditheredCanvas(img, width, height) {
-  const canvas = document.createElement("canvas");
-  canvas.width = width;
-  canvas.height = height;
-  canvas.style.width = `${width}px`;
-  canvas.style.height = `${height}px`;
-  canvas.setAttribute("aria-hidden", "true");
+// Returns the cover in black and white dots, on top of one in color dots.
+// Touch screens can't hover, so they skip the color one.
+function ditheredCanvases(img, width, height) {
+  const canvas = newCanvas(width, height);
 
   // Fill the canvas the way object-fit: cover does.
   const context = canvas.getContext("2d", { willReadFrequently: true });
@@ -49,33 +47,47 @@ function ditheredCanvas(img, width, height) {
   context.imageSmoothingQuality = "high";
   context.drawImage(img, (width - w) / 2, (height - h) / 2, w, h);
 
-  const image = context.getImageData(0, 0, width, height);
-  const gray = sharpen(stretchContrast(toGray(image.data)), width, height);
-  atkinson(gray, width, height);
-  gray.forEach((value, i) => {
-    image.data.fill(value, i * 4, i * 4 + 3);
-    image.data[i * 4 + 3] = 255;
-  });
+  const { data } = context.getImageData(0, 0, width, height);
+  const channels = [0, 1, 2].map(c => Float32Array.from({ length: width * height }, (_, i) => data[i * 4 + c]));
+  const gray = channels[0].map((red, i) => 0.299 * red + 0.587 * channels[1][i] + 0.114 * channels[2][i]);
+  const stretch = contrastStretch(gray);
+  const dots = values => atkinson(sharpen(values.map(stretch), width, height), width, height);
+
+  const black = dots(gray);
+  const mono = paint(canvas, [black, black, black]);
+  mono.className = "mono";
+  if (!matchMedia("(hover: hover)").matches) return [mono];
+  return [paint(newCanvas(width, height), channels.map(dots)), mono];
+}
+
+function newCanvas(width, height) {
+  const canvas = document.createElement("canvas");
+  canvas.width = width;
+  canvas.height = height;
+  canvas.style.width = `${width}px`;
+  canvas.style.height = `${height}px`;
+  canvas.setAttribute("aria-hidden", "true");
+  return canvas;
+}
+
+function paint(canvas, [red, green, blue]) {
+  const context = canvas.getContext("2d");
+  const image = context.createImageData(canvas.width, canvas.height);
+  for (let i = 0; i < red.length; i++) {
+    image.data.set([red[i], green[i], blue[i], 255], i * 4);
+  }
   context.putImageData(image, 0, 0);
   return canvas;
 }
 
-function toGray(data) {
-  const gray = new Float32Array(data.length / 4);
-  for (let i = 0; i < gray.length; i++) {
-    gray[i] = 0.299 * data[i * 4] + 0.587 * data[i * 4 + 1] + 0.114 * data[i * 4 + 2];
-  }
-  return gray;
-}
-
-// Spreads the grays from black to white. Nearly flat covers, such as plain
+// Spreads the tones from black to white. Nearly flat covers, such as plain
 // cloth, are left alone, since stretching them only brings out noise.
-function stretchContrast(gray) {
+function contrastStretch(gray) {
   const sorted = gray.slice().sort();
   const low = sorted[Math.floor(sorted.length * 0.01)];
   const high = sorted[Math.floor(sorted.length * 0.99)];
-  if (high - low < 50) return gray;
-  return gray.map(value => Math.min(255, Math.max(0, ((value - low) / (high - low)) * 255)));
+  if (high - low < 50) return value => value;
+  return value => Math.min(255, Math.max(0, ((value - low) / (high - low)) * 255));
 }
 
 // Keeps small lettering readable.
@@ -109,4 +121,5 @@ function atkinson(gray, width, height) {
       }
     }
   }
+  return gray;
 }

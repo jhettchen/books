@@ -7,7 +7,7 @@
 - `books.js` — the list of books: title, author, year, cover, status
 - `notes/` — one Markdown file per book, with its notes and quotes
 - `markdown.js` — turns the Markdown into HTML
-- `dither.js` — shows the covers in 1-bit black and white, with the color on hover
+- `dither.js` — shows the covers in 1-bit black and white, and in 1-bit color on hover
 - `style.css` — all styling
 - `covers/` — cover images (WebP, about 640px wide)
 - `.nojekyll` — keeps GitHub Pages from converting the notes itself; don't delete it

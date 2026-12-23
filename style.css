@@ -91,13 +91,10 @@ main {
   image-rendering: pixelated;
 }
 
-.book-cover-link:focus-visible canvas {
-  opacity: 0;
-}
-
 @media (hover: hover) {
-  .book-cover-link:hover canvas,
-  .book-detail .cover:hover canvas {
+  .book-cover-link:hover .mono,
+  .book-cover-link:focus-visible .mono,
+  .book-detail .cover:hover .mono {
     opacity: 0;
   }
 }
