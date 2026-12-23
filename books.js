@@ -5,7 +5,7 @@
 // cover: path or URL to the cover image; leave as "" if you don't have one yet
 //   (a plain placeholder box is shown until you fill it in)
 // blurb: your short review, a couple sentences
-//   (use \n for a line break, \n\n for a blank line)
+//   (use \n for a line break, \n\n for a blank line, \u00a0 for a space that won't wrap)
 // reference: optional full citation for quotes in the blurb, shown below it
 //   (wrap text in *asterisks* for italics)
 
@@ -26,7 +26,7 @@ const BOOKS = [
     year: 1899,
     cover: "covers/Interpretation-Of-Dreams.webp",
     status: "active",
-    blurb: "“Dreams are never concerned with trivialities; we do not allow our sleep to be disturbed by trifles.” (Freud, 1899/2010, p. 205)\n\n“I do not myself know what animals dream of. But a proverb, to which my attention was drawn by one of my students, does claim to know. ‘What,’ asks the proverb, ‘do geese dream of?’ And it replies, ‘Of maize.’ The whole theory that dreams are wish-fulfillments is contained in these two phrases.” (Freud, 1899/2010, pp. 155–157)",
+    blurb: "“Dreams are never concerned with trivialities; we do not allow our sleep to be disturbed by trifles.” (Freud, 1899/2010, Chapter 5, p.\u00a0205)\n\n“I do not myself know what animals dream of. But a proverb, to which my attention was drawn by one of my students, does claim to know. ‘What,’ asks the proverb, ‘do geese dream of?’ And it replies, ‘Of maize.’ The whole theory that dreams are wish-fulfillments is contained in these two phrases.” (Freud, 1899/2010, Chapter 3, pp.\u00a0155–157)",
     reference: "Freud, S. (2010). *The interpretation of dreams* (J. Strachey, Ed. & Trans.). Basic Books. (Original work published 1899)"
   },
   {

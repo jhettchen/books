@@ -78,6 +78,7 @@ main {
 
 .book-detail {
   display: flex;
+  align-items: flex-start;
   gap: 40px;
   flex-wrap: wrap;
   padding-top: 40px;
