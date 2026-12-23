@@ -141,6 +141,16 @@ main {
   white-space: pre-line;
 }
 
+.book-info p#book-reference {
+  margin-top: 28px;
+  padding-left: 24px;
+  text-indent: -24px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #333;
+  max-width: 480px;
+}
+
 @media (max-width: 500px) {
   .site-header h1 {
     letter-spacing: 2px;
