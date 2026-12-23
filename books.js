@@ -5,6 +5,7 @@
 // cover: path or URL to the cover image; leave as "" if you don't have one yet
 //   (a plain placeholder box is shown until you fill it in)
 // blurb: your short review, a couple sentences
+//   (use \n for a line break, \n\n for a blank line)
 
 const BOOKS = [
   {
@@ -23,7 +24,7 @@ const BOOKS = [
     year: 1899,
     cover: "covers/Interpretation-Of-Dreams.webp",
     status: "active",
-    blurb: "“Dreams are never concerned with trivialities; we do not allow our sleep to be disturbed by trifles.”"
+    blurb: "“Dreams are never concerned with trivialities; we do not allow our sleep to be disturbed by trifles.”\n\n“I do not myself know what animals dream of. But a proverb, to which my attention was drawn by one of my students, does claim to know. ‘What,’ asks the proverb, ‘do geese dream of?’ And it replies, ‘Of maize.’ The whole theory that dreams are wish-fulfillments is contained in these two phrases.”\n— Chapter 3, pp. 155–157. Translated by James Strachey (Basic Books, 2010)."
   },
   {
     slug: "females",
