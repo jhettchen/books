@@ -5,10 +5,12 @@ const book = BOOKS.find(b => b.slug === slug);
 if (book) {
   document.getElementById("page-title").textContent = book.title;
   if (book.cover) {
-    const img = document.getElementById("book-cover");
-    img.src = book.cover;
+    const cover = document.getElementById("book-cover");
+    const img = cover.querySelector("img");
+    cover.hidden = false;
+    dither(img);
     img.alt = book.title;
-    img.hidden = false;
+    img.src = book.cover;
   } else {
     document.getElementById("book-cover-placeholder").hidden = false;
   }

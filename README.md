@@ -7,6 +7,7 @@
 - `books.js` — the list of books: title, author, year, cover, status
 - `notes/` — one Markdown file per book, with its notes and quotes
 - `markdown.js` — turns the Markdown into HTML
+- `dither.js` — shows the covers in 1-bit black and white, with the color on hover
 - `style.css` — all styling
 - `covers/` — cover images (WebP, about 640px wide)
 - `.nojekyll` — keeps GitHub Pages from converting the notes itself; don't delete it
@@ -14,7 +15,7 @@
 ## Adding a book
 
 1. Add an entry to `books.js`.
-2. Put the cover in `covers/`.
+2. Put the cover in `covers/`, in color. The site makes the 1-bit version itself.
 3. Create `notes/<slug>.md`, using the same slug as in `books.js`. It can be empty.
 
 ## Writing notes
@@ -43,8 +44,8 @@ Obsidian work as they are: other properties and the opening `# Title` line are s
 
 ## Previewing
 
-Notes don't load when `book.html` is opened directly as a file. Run this in the project
-folder, then open http://localhost:8000:
+Notes don't load, and covers stay in color, when the pages are opened directly as files.
+Run this in the project folder, then open http://localhost:8000:
 
 ```bash
 python3 -m http.server

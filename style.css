@@ -7,7 +7,7 @@
 body {
   background: #ffffff;
   color: #000000;
-  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -55,13 +55,51 @@ main {
   color: #000;
 }
 
-.book-cover-link img,
+.book-cover-link .cover,
 .book-cover-link .cover-placeholder {
   width: 100%;
   aspect-ratio: 2 / 3;
-  object-fit: cover;
-  display: block;
   border: 1px solid #000;
+}
+
+.book-cover-link .cover img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cover {
+  position: relative;
+  overflow: hidden;
+}
+
+.cover img {
+  width: 100%;
+  display: block;
+  opacity: 0;
+}
+
+.cover.ready img {
+  opacity: 1;
+}
+
+.cover canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  image-rendering: pixelated;
+}
+
+.book-cover-link:focus-visible canvas {
+  opacity: 0;
+}
+
+@media (hover: hover) {
+  .book-cover-link:hover canvas,
+  .book-detail .cover:hover canvas {
+    opacity: 0;
+  }
 }
 
 .book-cover-link .cover-caption {
@@ -84,9 +122,8 @@ main {
   padding-top: 40px;
 }
 
-.book-detail img {
+.book-detail .cover {
   width: 260px;
-  height: auto;
   border: 1px solid #000;
 }
 

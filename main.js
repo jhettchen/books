@@ -8,10 +8,14 @@ function renderGrid(containerId, books) {
 
     let cover;
     if (book.cover) {
-      cover = document.createElement("img");
-      cover.loading = "lazy";
-      cover.src = book.cover;
-      cover.alt = book.title;
+      cover = document.createElement("div");
+      cover.className = "cover";
+      const img = document.createElement("img");
+      cover.appendChild(img);
+      dither(img);
+      img.loading = "lazy";
+      img.alt = book.title;
+      img.src = book.cover;
     } else {
       cover = document.createElement("div");
       cover.className = "cover-placeholder";
