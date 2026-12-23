@@ -32,8 +32,6 @@ Footnote:
 
 > “The dream-thoughts and the dream-content are presented to us like two versions of the same subject matter in two different languages. Or, more properly, the dream-content seems like a transcript of the dream-thoughts into another mode of expression, whose characters and syntactic laws it is our business to discover by comparing the original and the translation. The dream-thoughts are immediately comprehensible as soon as we have learnt them. The dream-content, on the other hand, is expressed as it were in a pictographic script, the characters of which have to be transposed individually into the language of the dream-thoughts. If we attempted to read these characters according to their pictorial value instead of according to their symbolic relation, we should clearly be led into error.” (Freud, 1899/2010, pp. 295–296)
 
-Then he goes on to describe the dream as a “picture-puzzle, a rebus”
-
 Condensation
 
 The dream “A lovely dream” (p. 302)
