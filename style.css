@@ -135,13 +135,6 @@ main {
   margin-bottom: 20px;
 }
 
-.book-info p#book-blurb {
-  font-size: 16px;
-  line-height: 1.6;
-  max-width: 480px;
-  white-space: pre-line;
-}
-
 #book-notes {
   max-width: 480px;
 }
@@ -156,14 +149,46 @@ main {
   margin-top: 0;
 }
 
-#book-notes p {
+#book-notes h4 {
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 24px 0 8px;
+}
+
+#book-notes p,
+#book-notes li {
   font-size: 16px;
   line-height: 1.6;
+}
+
+#book-notes p,
+#book-notes ul,
+#book-notes ol {
   margin-bottom: 16px;
 }
 
+#book-notes ul,
+#book-notes ol {
+  padding-left: 20px;
+}
+
+#book-notes li > ul,
+#book-notes li > ol {
+  margin-bottom: 0;
+}
+
+#book-notes hr {
+  border: 0;
+  border-top: 1px solid #000;
+  margin: 28px 0;
+}
+
+#book-notes a {
+  color: inherit;
+}
+
 #book-notes mark {
-  background: #eee;
+  background: yellow;
   color: inherit;
 }
 

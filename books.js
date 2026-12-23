@@ -4,12 +4,7 @@
 // year: publication year, shown on the book's detail page
 // cover: path or URL to the cover image; leave as "" if you don't have one yet
 //   (a plain placeholder box is shown until you fill it in)
-// blurb: your short review, a couple sentences
-//   (use \n for a line break, \n\n for a blank line, \u00a0 for a space that won't wrap)
-// notes: optional longer reading notes, between `backticks`, shown below the blurb
-//   (blank line between paragraphs, "## " for a heading, ==text== to highlight)
-// reference: optional full citation for the quotes, shown at the bottom
-// *asterisks* make italics in notes and reference
+// Notes and quotes for each book live in notes/<slug>.md (see README.md)
 
 const BOOKS = [
   {
@@ -18,8 +13,7 @@ const BOOKS = [
     author: "Christopher Lasch",
     year: 1979,
     cover: "covers/Culture-of-Narcissism.webp",
-    status: "active",
-    blurb: "Start here to understand every problem with mass culture. Foundational post-left reading."
+    status: "active"
   },
   {
     slug: "interpretation-of-dreams",
@@ -27,46 +21,7 @@ const BOOKS = [
     author: "Sigmund Freud",
     year: 1899,
     cover: "covers/Interpretation-Of-Dreams.webp",
-    status: "active",
-    blurb: "",
-    notes: `
-## Chapter I: The Scientific Literature Dealing with the Problems of Dreams
-
-Maury guillotine dream (pp.\u00a058–59)
-
-## Chapter III: Dreams as Wish-Fulfillments
-
-“I do not myself know what animals dream of. But a proverb, to which my attention was drawn by one of my students, does claim to know. ‘What,’ asks the proverb, ‘do geese dream of?’ And it replies, ‘Of maize.’ The whole theory that dreams are wish-fulfillments is contained in these two phrases.” (Freud, 1899/2010, pp.\u00a0155–157)
-
-## Chapter IV: Distortion in Dreams
-
-“I shall go back to the problem from which we started. The question raised was how dreams with a distressing content can be resolved into wish-fulfilments. We now see that ==this is possible if dream-distortion has occurred and if the distressing content serves only to disguise something that is wished for.== Bearing in mind our assumption of the existence of two psychical agencies, we can further say that distressing dreams do ==in fact contain something which is distressing to the *second* agency,== but something ==which at the same time fulfils a wish on the part of the *first* agency.== They are wishful dreams in so far as every dream arises from the first agency; ==the relation of the second agency towards dreams is of a *defensive* and not of a *creative* kind.== If we were to restrict ourselves to considering what the second agency contributes to dreams, we could never arrive at an understanding of them: all the conundrums which the authorities have observed in dreams would remain unsolved.” (Freud, 1899/2010, p.\u00a0170)
-
-## Chapter V: The Material and Sources of Dreams
-
-“Dreams are never concerned with trivialities; we do not allow our sleep to be disturbed by trifles.” (Freud, 1899/2010, p.\u00a0205)
-
-Exhibitionism mentioned.
-
-Footnote:
-
-“This allusion to the perversions as remnants of infantile sexual activity foreshadows Freud’s analysis of the sexual instinct in his *Three Essays*.” (Freud, 1899/2010, p.\u00a0263)
-
-“Children know nothing of the horrors of corruption, of freezing in the ice-cold grave, of the terrors of eternal nothingness—ideas which grown-up people find it so hard to tolerate, as is proved by all the myths of a future life.” (Freud, 1899/2010, p.\u00a0272)
-
-“==In my experience, which is already extensive, the chief part in the mental lives of all children who later become psychoneurotics is played by their parents.== Being in love with the one parent and hating the other are among the essential constituents of the stock of psychical impulses which is formed at that time and which is of such importance in determining the symptoms of the later neurosis. It is not my belief, however, ==that psychoneurotics differ sharply in this respect from other human beings who remain normal==—that they are able, that is, to create something absolutely new and peculiar to themselves. ==It is far more probable—and this is confirmed by occasional observations on normal children—that they are only distinguished by exhibiting on a magnified scale feelings of love and hatred to their parents which occur less obviously and less intensely in the minds of most children.==” (Freud, 1899/2010, p.\u00a0278)
-
-## Chapter VI: The Dream-Work
-
-“The dream-thoughts and the dream-content are presented to us like two versions of the same subject matter in two different languages. Or, more properly, the dream-content seems like a transcript of the dream-thoughts into another mode of expression, whose characters and syntactic laws it is our business to discover by comparing the original and the translation. The dream-thoughts are immediately comprehensible as soon as we have learnt them. The dream-content, on the other hand, is expressed as it were in a pictographic script, the characters of which have to be transposed individually into the language of the dream-thoughts. If we attempted to read these characters according to their pictorial value instead of according to their symbolic relation, we should clearly be led into error.” (Freud, 1899/2010, pp.\u00a0295–296)
-
-Then he goes on to describe the dream as a “picture-puzzle, a rebus”
-
-Condensation
-
-The dream “A lovely dream” (p.\u00a0302)
-`,
-    reference: "Freud, S. (2010). *The interpretation of dreams* (J. Strachey, Ed. & Trans.). Basic Books. (Original work published 1899)"
+    status: "active"
   },
   {
     slug: "females",
@@ -74,8 +29,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Andrea Long Chu",
     year: 2019,
     cover: "covers/Females.webp",
-    status: "archive",
-    blurb: "“Everyone is female, and everyone hates it.”"
+    status: "archive"
   },
   {
     slug: "american-psycho",
@@ -83,8 +37,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Bret Easton Ellis",
     year: 1991,
     cover: "covers/American-Psycho.webp",
-    status: "archive",
-    blurb: ""
+    status: "archive"
   },
   {
     slug: "ethics-and-infinity",
@@ -92,8 +45,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Emmanuel Levinas",
     year: 1982,
     cover: "covers/Ethics-and-Infinity.webp",
-    status: "archive",
-    blurb: ""
+    status: "archive"
   },
   {
     slug: "myth-of-sisyphus",
@@ -101,8 +53,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Albert Camus",
     year: 1942,
     cover: "covers/Myth-of-Sisyphus.webp",
-    status: "archive",
-    blurb: ""
+    status: "archive"
   },
   {
     slug: "famesick",
@@ -110,8 +61,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Lena Dunham",
     year: 2026,
     cover: "covers/Famesick.webp",
-    status: "archive",
-    blurb: ""
+    status: "archive"
   },
   {
     slug: "being-and-time",
@@ -119,8 +69,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Martin Heidegger",
     year: 1927,
     cover: "covers/Being-and-Time.webp",
-    status: "archive",
-    blurb: ""
+    status: "archive"
   },
   {
     slug: "civilization-and-its-discontents",
@@ -128,8 +77,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Sigmund Freud",
     year: 1930,
     cover: "covers/Civilization-and-Its-Discontents.webp",
-    status: "archive",
-    blurb: "“A small minority are enabled by their constitution to find happiness, in spite of everything, along the path of love. But far-reaching mental changes in the function of love are necessary before this can happen. These people make themselves independent of their object's acquiescence by displacing what they mainly value from being loved on to loving; they protect themselves against the loss of the object by directing their love, not to single objects but to all men alike; and they avoid uncertainties and disappointments of genital love by turning away from its sexual aims and transforming the instinct into an impulse with an inhibited aim.”"
+    status: "archive"
   },
   {
     slug: "three-essays-on-the-theory-of-sexuality",
@@ -137,8 +85,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Sigmund Freud",
     year: 1905,
     cover: "covers/Three-Essays-on-the-Theory-of-Sexuality.webp",
-    status: "archive",
-    blurb: ""
+    status: "archive"
   },
   {
     slug: "platform",
@@ -146,8 +93,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Michel Houellebecq",
     year: 2001,
     cover: "covers/Platform.webp",
-    status: "archive",
-    blurb: ""
+    status: "archive"
   },
   {
     slug: "elementary-particles",
@@ -155,8 +101,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Michel Houellebecq",
     year: 1998,
     cover: "covers/Elementary-Particles.webp",
-    status: "archive",
-    blurb: "“Humor won’t save you; it doesn’t really do anything at all. You can look at life ironically for years, maybe decades; there are people who seem to go through most of their lives seeing the funny side, but in the end, life always breaks your heart. Doesn’t matter how brave you are, how reserved, or how much you’ve developed a sense of humor, you still end up with your heart broken. That’s when you stop laughing. In the end there’s just the cold, the silence and the loneliness. In the end, there’s only death.”"
+    status: "archive"
   },
   {
     slug: "submission",
@@ -164,8 +109,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Michel Houellebecq",
     year: 2015,
     cover: "covers/Submission.webp",
-    status: "archive",
-    blurb: ""
+    status: "archive"
   },
   {
     slug: "bell-jar",
@@ -173,8 +117,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Sylvia Plath",
     year: 1963,
     cover: "covers/Bell-Jar.webp",
-    status: "archive",
-    blurb: ""
+    status: "archive"
   },
   {
     slug: "symposium",
@@ -182,8 +125,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Plato",
     year: "c. 385 BC",
     cover: "covers/Symposium.webp",
-    status: "archive",
-    blurb: ""
+    status: "archive"
   },
   {
     slug: "100-boyfriends",
@@ -191,8 +133,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Brontez Purnell",
     year: 2021,
     cover: "covers/100-Boyfriends.webp",
-    status: "archive",
-    blurb: ""
+    status: "archive"
   },
   {
     slug: "catcher-in-the-rye",
@@ -200,8 +141,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "J.D. Salinger",
     year: 1951,
     cover: "covers/Catcher-in-the-Rye.webp",
-    status: "archive",
-    blurb: ""
+    status: "archive"
   },
   {
     slug: "slaughterhouse-five",
@@ -209,8 +149,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Kurt Vonnegut",
     year: 1969,
     cover: "covers/Slaughterhouse-Five.webp",
-    status: "archive",
-    blurb: ""
+    status: "archive"
   },
   {
     slug: "the-painted-word",
@@ -218,8 +157,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Tom Wolfe",
     year: 1975,
     cover: "covers/The-Painted-Word.webp",
-    status: "archive",
-    blurb: ""
+    status: "archive"
   },
   {
     slug: "welcome-to-the-desert-of-the-real",
@@ -227,8 +165,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Slavoj Žižek",
     year: 2002,
     cover: "covers/Welcome-to-the-Desert-of-the-Real.webp",
-    status: "archive",
-    blurb: ""
+    status: "archive"
   },
   {
     slug: "heaven-in-disorder",
@@ -236,8 +173,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Slavoj Žižek",
     year: 2021,
     cover: "covers/Heaven-in-Disorder.webp",
-    status: "archive",
-    blurb: ""
+    status: "archive"
   },
   {
     slug: "bronze-age-mindset",
@@ -245,8 +181,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Bronze Age Pervert",
     year: 2018,
     cover: "covers/Bronze-Age-Mindset.webp",
-    status: "archive",
-    blurb: "“Many times I've wished, not so much that I was someone else, nor that I was immortal, but that I could live many different lives simultaneously and not be limited to being only one thing.”"
+    status: "archive"
   },
   {
     slug: "revolt-of-the-elites",
@@ -254,8 +189,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Christopher Lasch",
     year: 1995,
     cover: "covers/Revolt-of-the-Elites.webp",
-    status: "planned",
-    blurb: ""
+    status: "planned"
   },
   {
     slug: "tell-them-i-said-no",
@@ -263,8 +197,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Martin Herbert",
     year: 2016,
     cover: "covers/Tell-Them-I-Said-No.webp",
-    status: "planned",
-    blurb: ""
+    status: "planned"
   },
   {
     slug: "between-men",
@@ -272,8 +205,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Eve Kosofsky Sedgwick",
     year: 1985,
     cover: "covers/Between-Men.webp",
-    status: "planned",
-    blurb: ""
+    status: "planned"
   },
   {
     slug: "play-it-as-it-lays",
@@ -281,8 +213,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Joan Didion",
     year: 1970,
     cover: "covers/Play-It-As-It-Lays.webp",
-    status: "planned",
-    blurb: ""
+    status: "planned"
   },
   {
     slug: "sexual-personae",
@@ -290,8 +221,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Camille Paglia",
     year: 1990,
     cover: "covers/Sexual-Personae.webp",
-    status: "planned",
-    blurb: ""
+    status: "planned"
   },
   {
     slug: "serotonin",
@@ -299,8 +229,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Michel Houellebecq",
     year: 2019,
     cover: "covers/Serotonin.webp",
-    status: "planned",
-    blurb: ""
+    status: "planned"
   },
   {
     slug: "dirtbag",
@@ -308,8 +237,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Amber A'Lee Frost",
     year: 2023,
     cover: "covers/Dirtbag.webp",
-    status: "planned",
-    blurb: ""
+    status: "planned"
   },
   {
     slug: "against-interpretation",
@@ -317,8 +245,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Susan Sontag",
     year: 1966,
     cover: "covers/Against-Interpretation.webp",
-    status: "planned",
-    blurb: ""
+    status: "planned"
   },
   {
     slug: "bonfire-of-the-vanities",
@@ -326,8 +253,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Tom Wolfe",
     year: 1987,
     cover: "covers/Bonfire-of-the-Vanities.webp",
-    status: "planned",
-    blurb: ""
+    status: "planned"
   },
   {
     slug: "hannibal",
@@ -335,8 +261,7 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Thomas Harris",
     year: 1999,
     cover: "covers/Hannibal.webp",
-    status: "planned",
-    blurb: ""
+    status: "planned"
   },
   {
     slug: "sailor-who-fell-from-grace-with-the-sea",
@@ -344,7 +269,6 @@ The dream “A lovely dream” (p.\u00a0302)
     author: "Yukio Mishima",
     year: 1963,
     cover: "covers/Sailor-Who-Fell-From-Grace-With-The-Sea.webp",
-    status: "planned",
-    blurb: ""
+    status: "planned"
   }
 ];
